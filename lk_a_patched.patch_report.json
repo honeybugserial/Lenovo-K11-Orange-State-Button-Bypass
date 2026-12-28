@@ -1,0 +1,15 @@
+{
+    "timestamp": "20261226_140451",
+    "image": "lk_a.img",
+    "image_version": 1,
+    "total_patches": 1,
+    "applied_patches": 1,
+    "skipped_patches": 0,
+    "dry_run": false,
+    "security_policies_patched": false,
+    "results": {
+        "dm_verity": {
+            "30b583b002ab0022": true
+        }
+    }
+}
