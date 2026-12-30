@@ -1,0 +1,16 @@
+{
+    "timestamp": "20261229_231508",
+    "image": "lk_b_patched.img",
+    "image_version": 1,
+    "total_patches": 2,
+    "applied_patches": 1,
+    "skipped_patches": 1,
+    "dry_run": false,
+    "security_policies_patched": false,
+    "results": {
+        "orange_state": {
+            "08b50a4b7b441b681b68022b": false,
+            "08b50e4b7b441b681b68022b": true
+        }
+    }
+}
